@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Soundwave 2025 - Konser</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/countdown@2.6.0/dist/countdown.min.js"></script>
+    <style>
+        /* Hero with dark overlay */
+        .hero {
+            position: relative;
+            background: url('img/hero6.jpg') center/cover no-repeat;
+            height: 100vh;
+            color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.6);
+            z-index: 0;
+        }
+
+        .hero > div {
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Cards */
+        .card {
+            background-color: rgba(0, 0, 0, 0.5);
+            padding: 20px;
+            border-radius: 10px;
+            width: 200px;
+            text-align: center;
+            margin: 10px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .card img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 50%;
+            margin-bottom: 15px;
+        }
+
+        /* CTA buttons */
+        .cta-btn {
+            background-color: #000000;
+            color: #ffffff;
+            padding: 15px 30px;
+            font-size: 1.2rem;
+            border-radius: 8px;
+            transition: background-color 0.3s ease;
+        }
+
+        .cta-btn:hover {
+            background-color: #000000;
+        }
+
+        /* Countdown styling */
+        .countdown {
+            background: linear-gradient(180deg, rgba(255, 255, 255, 0.8), rgba(104, 104, 148, 0.2));
+            padding: 20px;
+            color: #000000;
+            font-size: 2rem;
+            border-radius: 8px;
+        }
+
+        /* Ticket buttons */
+        .ticket-option button {
+            background-color: #000000;
+            padding: 12px 24px;
+            border-radius: 8px;
+            color: white;
+            font-weight: bold;
+            font-size: 1.25rem;
+            width: 100%;
+            transition: background-color 0.3s ease;
+        }
+
+        .ticket-option button:hover {
+            background-color: #524f4f;
+        }
+
+        /* Footer and socials */
+        .footer {
+            background-color: #111;
+            color: #aaa;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .socials a {
+            margin: 0 10px;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 1.5rem;
+        }
+
+        .socials a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-900 text-white font-sans">
+
+    <!-- Hero Section -->
+<section class="hero">
+  <div class="px-4 text-center">
+    <h1 class="text-5xl font-bold drop-shadow-lg">Soundwave 2025</h1>
+    <p class="mt-4 text-2xl text-yellow-400">15-16 Oktober 2025</p>
+    <p class="text-lg">Stadion Maguwoharjo, Sleman</p>
+    <a href="#tickets"
+      class="mt-6 inline-block bg-gray-400 hover:bg-white text-white hover:text-gray-700 border border-gray-400 px-6 py-3 rounded-lg text-lg transition">
+      Beli Tiket Sekarang
+    </a>
+  </div>
+</section>
+
+<!-- Tambahkan di <head> atau <style> -->
+<style>
+  .icon-abu-putih {
+    color: #dcdcdc !important;
+  }
+</style>
+
+<!-- Value Proposition Highlights -->
+<section class="bg-gray-800 text-white py-20 text-center">
+  <h2 class="text-4xl font-bold">Kenapa Harus Datang?</h2>
+  <p class="mt-4 max-w-3xl mx-auto text-lg text-gray-300">
+    Soundwave bukan sekadar konser — ini adalah pengalaman imersif yang menggabungkan musik, seni visual, teknologi, dan komunitas pecinta musik dari seluruh Indonesia.
+  </p>
+
+  <div class="max-w-6xl mx-auto px-6 mt-16">
+    <div class="grid sm:grid-cols-3 gap-12">
+
+      <!-- Card 1 -->
+      <div
+        data-aos="fade-up" data-aos-delay="100" data-aos-duration="800"
+        class="bg-black bg-opacity-50 rounded-xl p-8 flex flex-col items-center text-center
+               hover:bg-gray-900 hover:text-gray-100 transition-all duration-500 shadow-lg cursor-pointer
+               hover:scale-105 hover:shadow-[0_0_20px_6px_rgba(100,100,100,0.75)]"
+      >
+        <!-- Icon -->
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16 mb-5 text-gray-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M9 19V6l12-2v13" />
+          <circle cx="6" cy="18" r="3" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <h3 class="text-2xl font-bold mb-3">Line-up Legendaris</h3>
+        <p class="text-gray-300">Musisi lokal dan internasional yang mengguncang panggung utama dengan energi tiada henti.</p>
+      </div>
+
+      <!-- Card 2 -->
+      <div
+        data-aos="fade-up" data-aos-delay="300" data-aos-duration="800"
+        class="bg-black bg-opacity-50 rounded-xl p-8 flex flex-col items-center text-center
+               hover:bg-gray-900 hover:text-gray-100 transition-all duration-500 shadow-lg cursor-pointer
+               hover:scale-105 hover:shadow-[0_0_20px_6px_rgba(100,100,100,0.75)]"
+      >
+        <!-- Icon -->
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16 mb-5 text-gray-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <rect x="3" y="7" width="15" height="10" rx="2" ry="2" stroke-linejoin="round" stroke-linecap="round" />
+          <path d="M21 7l-6 5 6 5V7z" stroke-linejoin="round" stroke-linecap="round" />
+        </svg>
+        <h3 class="text-2xl font-bold mb-3">Visual Immersive</h3>
+        <p class="text-gray-300">Proyeksi interaktif dan pencahayaan futuristik yang membuat panggung hidup.</p>
+      </div>
+
+      <!-- Card 3 -->
+      <div
+        data-aos="fade-up" data-aos-delay="500" data-aos-duration="800"
+        class="bg-black bg-opacity-50 rounded-xl p-8 flex flex-col items-center text-center
+               hover:bg-gray-900 hover:text-gray-100 transition-all duration-500 shadow-lg cursor-pointer
+               hover:scale-105 hover:shadow-[0_0_20px_6px_rgba(100,100,100,0.75)]"
+      >
+        <!-- Icon -->
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16 mb-5 text-gray-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 15h16M4 19h16M6 11v-1a3 3 0 013-3h6a3 3 0 013 3v1" />
+          <circle cx="12" cy="17" r="3" />
+        </svg>
+        <h3 class="text-2xl font-bold mb-3">Zona Kuliner</h3>
+        <p class="text-gray-300">Food truck dan stand makanan favorit lengkap, memanjakan lidahmu selama festival.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- AOS CDN -->
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+
+<!-- AOS Library -->
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+
+<!-- Jangan lupa ini di akhir body -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+
+    <!-- Gallery -->
+   <section class="bg-gray-900 py-16 text-center">
+  <h2 class="text-4xl font-bold mb-8 text-white" data-aos="fade-up">Suasana Tahun Lalu</h2>
+  <div class="flex flex-wrap justify-center gap-4 px-4">
+    <img src="img/gallery1.jpg" alt="Soundwave Crowd" class="w-72 h-48 object-cover rounded-lg shadow-lg hover:scale-105 transition" data-aos="zoom-in" data-aos-delay="100" />
+    <img src="img/gallery2.jpg" alt="Panggung Soundwave" class="w-72 h-48 object-cover rounded-lg shadow-lg hover:scale-105 transition" data-aos="zoom-in" data-aos-delay="200" />
+    <img src="img/gallery3.jpg" alt="Lampu Visual" class="w-72 h-48 object-cover rounded-lg shadow-lg hover:scale-105 transition" data-aos="zoom-in" data-aos-delay="300" />
+  </div>
+</section>
+
+<!-- Lineup Section -->
+<section class="bg-gradient-to-b from-gray-800 to-black py-16 px-4 text-center" data-aos="fade-up" data-aos-duration="1000">
+
+  <!-- Day 1 -->
+  <h2 class="text-3xl md:text-4xl font-bold text-white mb-10">Line-up Day 1</h2>
+  <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-6 max-w-6xl mx-auto">
+    <div class="card group bg-gray-900 rounded-lg shadow-lg overflow-hidden transition-transform transform hover:scale-105" data-aos="fade-up" data-aos-delay="100">
+      <img src="img/fstiv2.jpg" alt="Old Friend" class="w-full h-48 object-cover" />
+      <p class="text-lg text-white mt-3 mb-4 font-semibold group-hover:text-yellow-400 transition-colors">Old Friend</p>
+    </div>
+    <div class="card group bg-gray-900 rounded-lg shadow-lg overflow-hidden transition-transform transform hover:scale-105" data-aos="fade-up" data-aos-delay="200">
+      <img src="img/theadams.jpg" alt="The Adams" class="w-full h-48 object-cover" />
+      <p class="text-lg text-white mt-3 mb-4 font-semibold group-hover:text-yellow-400 transition-colors">The Adams</p>
+    </div>
+    <div class="card group bg-gray-900 rounded-lg shadow-lg overflow-hidden transition-transform transform hover:scale-105" data-aos="fade-up" data-aos-delay="300">
+      <img src="img/510.png" alt="Over Distortion" class="w-full h-48 object-cover" />
+      <p class="text-lg text-white mt-3 mb-4 font-semibold group-hover:text-yellow-400 transition-colors">Over Distortion</p>
+    </div>
+    <div class="card group bg-gray-900 rounded-lg shadow-lg overflow-hidden transition-transform transform hover:scale-105" data-aos="fade-up" data-aos-delay="400">
+      <img src="img/thesmith.jpg" alt="The Smith" class="w-full h-48 object-cover" />
+      <p class="text-lg text-white mt-3 mb-4 font-semibold group-hover:text-yellow-400 transition-colors">The Smith</p>
+    </div>
+    <div class="card group bg-gray-900 rounded-lg shadow-lg overflow-hidden transition-transform transform hover:scale-105" data-aos="fade-up" data-aos-delay="500">
+      <img src="img/tsr.jpg" alt="The Stone Roses" class="w-full h-48 object-cover" />
+      <p class="text-lg text-white mt-3 mb-4 font-semibold group-hover:text-yellow-400 transition-colors">The Stone Roses</p>
+    </div>
+  </div>
+  
+
+  <!-- Day 2 -->
+  <h2 class="text-3xl md:text-4xl font-bold text-white mt-20 mb-10">Line-up Day 2</h2>
+  <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-6 max-w-5xl mx-auto">
+    <div class="card group bg-gray-900 rounded-lg shadow-lg overflow-hidden transition-transform transform hover:scale-105" data-aos="fade-up" data-aos-delay="100">
+      <img src="img/fstiv2.jpg" alt="Fstvlst" class="w-full h-48 object-cover" />
+      <p class="text-lg text-white mt-3 mb-4 font-semibold group-hover:text-yellow-400 transition-colors">Fstvlst x The Adams</p>
+    </div>
+    <div class="card group bg-gray-900 rounded-lg shadow-lg overflow-hidden transition-transform transform hover:scale-105" data-aos="fade-up" data-aos-delay="200">
+      <img src="img/theadams.jpg" alt="The Adams" class="w-full h-48 object-cover" />
+      <p class="text-lg text-white mt-3 mb-4 font-semibold group-hover:text-yellow-400 transition-colors">The Adams</p>
+    </div>
+    <div class="card group bg-gray-900 rounded-lg shadow-lg overflow-hidden transition-transform transform hover:scale-105" data-aos="fade-up" data-aos-delay="400">
+      <img src="img/thesmith.jpg" alt="The Smith" class="w-full h-48 object-cover" />
+      <p class="text-lg text-white mt-3 mb-4 font-semibold group-hover:text-yellow-400 transition-colors">The Smith</p>
+    </div>
+    <div class="card group bg-gray-900 rounded-lg shadow-lg overflow-hidden transition-transform transform hover:scale-105" data-aos="fade-up" data-aos-delay="500">
+      <img src="img/tsr.jpg" alt="The Stone Roses" class="w-full h-48 object-cover" />
+      <p class="text-lg text-white mt-3 mb-4 font-semibold group-hover:text-yellow-400 transition-colors">The Stone Roses</p>
+    </div>
+  </div>
+</section>
+
+    <!-- Testimoni -->
+   <section class="bg-gray-800 py-16 text-center">
+  <h2 class="text-3xl font-bold mb-6" data-aos="fade-up">Apa Kata Mereka?</h2>
+  <div class="max-w-4xl mx-auto space-y-8 text-gray-300">
+    <blockquote class="italic" data-aos="zoom-in" data-aos-delay="100">"Soundwave selalu jadi highlight tahunanku. Gak pernah gagal!" <br /><span class="font-bold">— Rina, Jogja</span></blockquote>
+    <blockquote class="italic" data-aos="zoom-in" data-aos-delay="200">"Line-up dan visual-nya gila sih. Worth every penny!" <br /><span class="font-bold">— Ardi, Bandung</span></blockquote>
+  </div>
+</section>
+
+
+
+    <!-- Tiket Section -->
+   <section id="tickets" class="bg-gray-900 py-20 text-center">
+  <h2 class="text-4xl font-bold mb-6">Tiket</h2>
+  <p class="text-xl mb-10">Pilih tiketmu dan nikmati konser terbaik!</p>
+
+  <div class="flex flex-col sm:flex-row justify-center items-center gap-8 max-w-4xl mx-auto px-4">
+    <div
+      class="ticket-option bg-gray-800 rounded-xl p-8 w-64 hover:scale-105 transition shadow-lg"
+      data-aos="fade-right"
+      data-aos-delay="100"
+    >
+      <h3 class="text-2xl mb-2">Normal</h3>
+      <p class="text-xl mb-6">Rp 235.000</p>
+      <a href="https://wa.me/yourwhatsappnumber?text=Beli+Tiket+Normal" target="_blank" class="block">
+        <button
+          class="flex items-center justify-center gap-2 py-3 px-8 bg-pink-600 text-white rounded-lg text-xl font-bold hover:bg-pink-700 transition-all w-full"
+        >
+          <i class="fas fa-ticket-alt"></i>
+          Beli Tiket
+        </button>
+      </a>
+    </div>
+
+    <div
+      class="ticket-option bg-gray-800 rounded-xl p-8 w-64 hover:scale-105 transition shadow-lg"
+      data-aos="fade-left"
+      data-aos-delay="200"
+    >
+      <h3 class="text-2xl mb-2">VIP</h3>
+      <p class="text-xl mb-6">Rp 335.000</p>
+      <a href="https://wa.me/yourwhatsappnumber?text=Beli+Tiket+VIP" target="_blank" class="block">
+        <button
+          class="flex items-center justify-center gap-2 py-3 px-8 bg-yellow-600 text-white rounded-lg text-xl font-bold hover:bg-yellow-700 transition-all w-full"
+        >
+          <i class="fas fa-crown"></i>
+          Beli Tiket
+        </button>
+      </a>
+    </div>
+  </div>
+</section>
+
+    <!-- Countdown Section -->
+    <section class="bg-gray-800 text-white text-center py-20">
+        <h2 class="text-4xl font-bold">Hitung Mundur Menuju Konser</h2>
+        <div id="timer" class="text-3xl mt-4 font-mono"></div>
+    </section>
+
+    <!-- About / Venue Info -->
+    <section class="bg-gray-800 text-white text-center py-16 px-4 max-w-3xl mx-auto">
+        <h2 class="text-3xl font-bold mb-6">Tentang Soundwave 2025</h2>
+        <p class="text-gray-300 text-lg leading-relaxed">
+            Soundwave Festival adalah event tahunan yang menghadirkan pengalaman musik dan seni terbaik di Indonesia. Bertempat
+            di Stadion Maguwoharjo, Sleman, acara ini menggabungkan berbagai genre musik, teknologi panggung terkini, dan
+            suasana yang ramah untuk semua umur.
+        </p>
+    </section>
+
+    <!-- FAQ Section -->
+     <section class="bg-gray-900 text-white text-center py-16 px-4 max-w-3xl mx-auto">
+  <h2 class="text-3xl font-bold mb-6" data-aos="fade-up">FAQ</h2>
+  <div class="space-y-4 text-left text-gray-300" data-aos="fade-up" data-aos-delay="200">
+    <div class="faq-item border-b border-gray-700 pb-4 cursor-pointer transition-transform duration-300 ease-in-out hover:scale-105 hover:bg-gray-800 hover:shadow-lg rounded-md">
+      <h3 class="faq-question font-semibold text-lg flex justify-between items-center">
+        Apakah ada parkir tersedia?
+        <span class="faq-icon transition-transform duration-300 ease-in-out">+</span>
+      </h3>
+      <p class="faq-answer mt-2 hidden">Ya, tersedia area parkir luas di sekitar stadion untuk kendaraan roda dua dan empat.</p>
+    </div>
+    <div class="faq-item border-b border-gray-700 pb-4 cursor-pointer transition-transform duration-300 ease-in-out hover:scale-105 hover:bg-gray-800 hover:shadow-lg rounded-md">
+      <h3 class="faq-question font-semibold text-lg flex justify-between items-center">
+        Bolehkah membawa makanan/minuman?
+        <span class="faq-icon transition-transform duration-300 ease-in-out">+</span>
+      </h3>
+      <p class="faq-answer mt-2 hidden">Tidak diperbolehkan membawa makanan dan minuman dari luar untuk menjaga kebersihan area konser.</p>
+    </div>
+    <div class="faq-item border-b border-gray-700 pb-4 cursor-pointer transition-transform duration-300 ease-in-out hover:scale-105 hover:bg-gray-800 hover:shadow-lg rounded-md">
+      <h3 class="faq-question font-semibold text-lg flex justify-between items-center">
+        Apakah acara ini ramah anak-anak?
+        <span class="faq-icon transition-transform duration-300 ease-in-out">+</span>
+      </h3>
+      <p class="faq-answer mt-2 hidden">Ya, acara ini family-friendly dan ada area khusus untuk anak-anak.</p>
+    </div>
+  </div>
+</section>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <p class="text-sm sm:text-base">&copy; 2025 Soundwave Festival</p>
+        <div class="socials mt-4">
+            <a href="#" class="text-xl sm:text-2xl mx-2 text-pink-600 hover:text-pink-400">Instagram</a>
+            <a href="#" class="text-xl sm:text-2xl mx-2 text-pink-600 hover:text-pink-400">Facebook</a>
+            <a href="#" class="text-xl sm:text-2xl mx-2 text-pink-600 hover:text-pink-400">Twitter</a>
+        </div>
+    </footer>
+
+    <script>
+        const countdownDate = new Date("Oct 15, 2025 00:00:00").getTime();
+
+        let x = setInterval(function () {
+            let now = new Date().getTime();
+            let distance = countdownDate - now;
+
+            if (distance < 0) {
+                clearInterval(x);
+                document.getElementById("timer").innerHTML = "Konser Dimulai!";
+                return;
+            }
+
+            let days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            let hours = Math.floor(
+                (distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60)
+            );
+            let minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            let seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            document.getElementById("timer").innerHTML =
+                days +
+                "d " +
+                hours +
+                "h " +
+                minutes +
+                "m " +
+                seconds +
+                "s ";
+        }, 1000);
+
+        // Buka Tutup FAQ
+        document.querySelectorAll('.faq-item').forEach(item => {
+    item.addEventListener('click', () => {
+      const answer = item.querySelector('.faq-answer');
+      const icon = item.querySelector('.faq-icon');
+      const isOpen = !answer.classList.contains('hidden');
+
+      // Tutup semua jawaban lain
+      document.querySelectorAll('.faq-answer').forEach(ans => ans.classList.add('hidden'));
+      document.querySelectorAll('.faq-icon').forEach(ic => ic.textContent = '+');
+
+      // Toggle jawaban yang diklik
+      if (!isOpen) {
+        answer.classList.remove('hidden');
+        icon.textContent = '−';
+      }
+    });
+  });
+    </script>
+</body>
+
+</html>
